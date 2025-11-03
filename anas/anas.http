@@ -1,0 +1,6 @@
+@anas_HostAddress = http://localhost:5287
+
+GET {{anas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
